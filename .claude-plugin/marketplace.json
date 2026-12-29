@@ -1,0 +1,12 @@
+{
+  "name": "xchen909-skills",
+  "metadata": { "description": "Claude skills by Xinghan Chen" },
+  "owner": { "name": "Xinghan Chen" },
+  "plugins": [
+    {
+      "name": "writing",
+      "source": "./plugins/writing",
+      "description": "Writing that starts from what you mean and what the reader will take away"
+    }
+  ]
+}
