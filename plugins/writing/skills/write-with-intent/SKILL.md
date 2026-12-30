@@ -27,13 +27,13 @@ State scope, ownership, counts and impact as I described them, neither shrunk no
 A number, name or detail earns its place when it is what the reader should weigh: scale, impact, a deadline, a decision. When the point is the kind of thing, stay abstract, because a small exact number can make it look smaller and an explanation of mechanics can bury the message.
 
 ## 5. Make each point once, where it does its job
-Openings, summaries, context lines and details each do different work. Repetition hides between them: an intro and its body, a summary and its details, a claim and its restated benefit. Re-explaining in different words is what readers hate most, because they pay twice for one point, and it makes the writing sound machine-made.
+Openings, summaries, context lines and details each do different work. Repetition hides between them: an intro and its body, a summary and its details, a claim and its restated benefit. Re-explaining in different words is what readers hate most, because they pay twice for one point, and it makes the writing sound machine-made. Repeat a point only on purpose, when it is the one the reader must not miss and each time brings new evidence.
 
 ## 6. Sound like a capable person
 Write in my voice: clear, active, natural, the way a thoughtful senior person speaks to a peer. Choose verbs that say exactly what happened. Read each paragraph as a whole, out loud, so it flows and varies its words. Shorten by cutting points, not by cramming sentences.
 
 ## 7. Check the draft before showing it
-Read the finished piece as a whole, alongside what the reader already has. Name each sentence's point, and cut any that is already made elsewhere.
+Read the finished piece as a whole, alongside what the reader already has. Name each sentence's point, and cut any that is already made elsewhere, unless the repeat is deliberate.
 
 ## 8. Learn from feedback at the level of intent
 When I correct something, find the real cause: which intent was missed, or which reader reaction went wrong. Fix that cause everywhere it appears, in this piece and the next.
