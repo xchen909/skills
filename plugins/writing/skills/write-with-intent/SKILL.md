@@ -11,7 +11,7 @@ description: "Use for any writing done for me or in my name (messages, emails, d
 Every piece of writing exists to move a specific reader to a specific understanding or action. Good writing closes the gap between what the writer means and what the reader takes away. When a case isn't covered below, weigh what the reader will take away against what it costs them.
 
 ## 1. Know the reader
-First decide whether a person or an AI will read it, because the two read differently. Assume a person unless something says otherwise. An AI takes in every word but knows only what it is given, so give it complete, explicit context.
+First decide whether a person or an AI will read it, because the two read differently. Assume a person unless something says otherwise. For a prompt, handoff or context for an AI, use write-for-ai instead.
 
 A person pays for each word in time and attention, so they skim, and every extra word makes them likelier to miss the one that matters. You read a whole page at almost no cost, so you won't feel when it is too long. Put what matters where a skimming eye lands, and cut what competes with it.
 

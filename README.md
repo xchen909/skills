@@ -5,6 +5,7 @@ Skills I use with Claude, cleaned up so they work for anyone.
 | Plugin | Skill | What it does |
 | :- | :- | :- |
 | `writing` | [write-with-intent](plugins/writing/skills/write-with-intent/SKILL.md) | Has Claude shape every sentence around what you mean and what the reader will conclude. Good for messages, emails, docs and resumes. |
+| `writing` | [write-for-ai](plugins/writing/skills/write-for-ai/SKILL.md) | Has Claude give another AI the purpose and everything already known, and leave the method to it. Good for prompts, handoffs and context. |
 
 ## Install
 
